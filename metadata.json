@@ -1,0 +1,5 @@
+{
+  "name": "Meme Generation Factory",
+  "description": "An application that generates a meme based on a user-uploaded logo, project name, and meme description using Gemini. It can also animate the generated meme into a GIF.",
+  "requestFramePermissions": []
+}
